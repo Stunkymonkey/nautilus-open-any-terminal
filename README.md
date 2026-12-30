@@ -50,6 +50,7 @@ The following terminal emulators are fully supported. PRs for other terminals ar
 - `uwsm-terminal`
 - `warp`
 - `wezterm`
+- `witty`
 - `xfce4-terminal`
 - `xterm`/`uxterm`
 
