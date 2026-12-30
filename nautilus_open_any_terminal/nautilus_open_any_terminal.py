@@ -144,6 +144,12 @@ TERMINALS = {
         new_window_arguments=["start"],
         flatpak_package="org.wezfurlong.wezterm",
     ),
+    "witty": Terminal(
+        "Witty",
+        workdir_arguments=["--working-directory"],
+        workdir_value_inline=True,
+        new_window_arguments=["+new-window"],
+    ),
     "xfce4-terminal": Terminal("Xfce Terminal", new_tab_arguments=["--tab"]),
     "xterm": Terminal("XTerm"),
 }
